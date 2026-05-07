@@ -1,0 +1,16 @@
+
+browserName = "Chrome"
+             browserVersion ="146.0",
+             platformName = "Windows 10"
+
+TestScenario01 --> DA-WIN-1047986-1776188230097664751TNV
+TestScenario02 --> DA-WIN-1047986-1776188230105802066KBW
+TestScenario03 --> DA-WIN-1047986-1776188377727182361YZZ
+
+browserName = "Edge"
+             browserVersion ="146.0",
+             platformName = "Linux"
+
+TestScenario01 --> DAL-UBU-1047986-1776188991584864223LYB
+TestScenario02 --> DAL-UBU-1047986-1776189062034055853ZKG
+TestScenario03 --> DAL-UBU-1047986-1776189123313502506CHM
